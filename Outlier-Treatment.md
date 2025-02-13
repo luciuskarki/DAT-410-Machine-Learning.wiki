@@ -14,7 +14,7 @@ Only when outliers are treated as noise
 > Create groups of values such that outliers belong to groups.
 
 # Detecting outliers (with the help of visualization)
-## If the data is distributed normally:
+## For Normal distributions
 > Use empirical relations of Normal distribution
 > Data points that fall below μ-3σ or above μ+3σ are outliers
 
