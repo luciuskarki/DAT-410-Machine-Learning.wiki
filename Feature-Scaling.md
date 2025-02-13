@@ -7,7 +7,7 @@ A technique used to transform the values of features in a dataset to a similar s
 Scales each feature by dividing it by its absolute maximum value, ensuring all values fall within the range [-1,1]
 
 <img width="400" alt="image" src="https://github.com/user-attachments/assets/5fe9f24e-6734-48e6-82e8-8ed86f1c47b1" />
-> Used for when the dataset has both positive and negative values and absolute maximum scaling suffices for the application
+> Used for when the dataset has both positive and negative values and absolute maximum scaling suffices for the application <br>
 ### Advantages
 - Simple and intuitive
 - Handles both positive and negative values
