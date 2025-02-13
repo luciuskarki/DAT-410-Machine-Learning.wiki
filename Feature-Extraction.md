@@ -1,4 +1,4 @@
-The process of reducing high dimensional data to a lower dimension space
+The process of reducing high dimensional data to a lower dimension space <br></br>
 Data in table format = numerical data
 
 # Advantages
