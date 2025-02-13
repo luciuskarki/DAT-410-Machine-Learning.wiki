@@ -1,4 +1,4 @@
-> Only when outliers are treated as noise
+Only when outliers are treated as noise
 
 # Challenges
 > 1. Defining a representative normal region
@@ -21,3 +21,7 @@
 ## For Skewed distributions:
 > Use inter quartile range proximity rule
 > Data will be selected based on percentiles
+> Choose only 75% of the data
+
+## For other distributions:
+> Use a combination!
