@@ -1,13 +1,14 @@
 A technique used to transform the values of features in a dataset to a similar scale or fixed range.
-> It guarantees that all features are on a comparable scale <br>
-> Ensures that each feature is given the same consideration
+- It guarantees that all features are on a comparable scale
+- Ensures that each feature is given the same consideration
 
 # Techniques:
 ## Absolute Maximum Scaling
 Scales each feature by dividing it by its absolute maximum value, ensuring all values fall within the range [-1,1]
 
-<img width="400" alt="image" src="https://github.com/user-attachments/assets/5fe9f24e-6734-48e6-82e8-8ed86f1c47b1" />
-> Used for when the dataset has both positive and negative values and absolute maximum scaling suffices for the application <br>
+<img width="400" alt="image" src="https://github.com/user-attachments/assets/5fe9f24e-6734-48e6-82e8-8ed86f1c47b1" /><br>
+> Used for when the dataset has both positive and negative values and absolute maximum scaling suffices for the application
+
 ### Advantages
 - Simple and intuitive
 - Handles both positive and negative values
