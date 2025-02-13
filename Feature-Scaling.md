@@ -9,10 +9,10 @@ Scales each feature by dividing it by its absolute maximum value, ensuring all v
 <img width="400" alt="image" src="https://github.com/user-attachments/assets/5fe9f24e-6734-48e6-82e8-8ed86f1c47b1" /><br>
 Used for when the dataset has both positive and negative values and absolute maximum scaling suffices for the application
 
-### Advantages
+**Advantages**
 - Simple and intuitive
 - Handles both positive and negative values
-### Disadvantages
+**Disadvantages**
 - Sensitive to outliers
 
 ## Min-Max Scaling
@@ -20,10 +20,10 @@ Scales features to a fixed range, typically [0,1], by shifting and rescaling the
 
 <img width="400" alt="image" src="https://github.com/user-attachments/assets/b4148e2a-8b6e-42a3-9d40-1b16b384c2fb" /><br>
 Used for when the range of data values needs to be preserved but normalized
-### Advantages
+**Advantages**
 - Simple and intuitive
 - Preserves relationships between values
-### Disadvantages
+**Disadvantages**
 - Sensitive to outliers, as extreme values distort the scaling
 
 ## Standardization
@@ -31,10 +31,10 @@ Scales features to have a mean of 0 and a standard deviation of 1, making them u
 
 <img width="400" alt="image" src="https://github.com/user-attachments/assets/5ce612d9-14d3-4f11-a6df-eb14b2f314e4" /><br>
 Used when features follow a normal distribution or algorithms assume Gaussian data
-### Advamtages
+**Advantages**
 - Handles outliers better than min-max scaling
 - Essential for PCA, k-means, and SVM
-### Disadvantages
+**Disadvantages**
 - Less intuitive range compared to min-max scaling
 
 ## Normalization
@@ -42,10 +42,10 @@ Scales feature to make the norm (magnitude) of each feature vector equal to 1
 
 <img width="400" alt="image" src="https://github.com/user-attachments/assets/57e9d217-4bf8-4adc-841b-6e499c5e83ba" /><br>
 Used for text mining and image processing, where the magnitude of feature vectors varies significantly
-### Advantages
+**Advantages**
 - Ensures all vectors have the same magnitude
 - Maintains relative distances between points
-### Disadvantages
+**Disadvantages**
 - Not suitable for datasets with zero centered features
 
 L1 = Manhattan
